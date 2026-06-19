@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio for agentic AI backend systems, MCP tool integrations, secure agent harnesses, tracing, replay, and memory-safe infrastructure."
+    />
+    <title>Dev Kumar | Agent Harness Engineering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="agent-canvas" aria-hidden="true"></canvas>
+    <div class="page-shell">
+      <header class="topbar" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>
+            <strong>Dev Kumar</strong>
+            <small>Software Engineer</small>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Portfolio sections">
+          <a href="#architecture">Harness</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </nav>
+        <div class="profile-links">
+          <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero section-band">
+          <div class="hero-grid">
+            <div class="hero-copy reveal">
+              <p class="eyebrow">Agentic AI | Backend systems | Secure tool execution</p>
+              <h1>Agent harnesses built for controlled autonomy.</h1>
+              <p class="hero-lede">
+                I build model-agnostic agent loops, MCP tool integrations, cross-session memory, scheduling,
+                sandboxed execution, and traceable backend systems that stay explainable under production pressure.
+              </p>
+              <p class="dynamic-line" aria-live="polite">
+                Runtime signal:
+                <span id="rotating-signal">planning loops with guarded tool access</span>
+              </p>
+              <div class="hero-actions" aria-label="Primary actions">
+                <a class="button primary" href="#projects">View Projects</a>
+                <a class="button secondary" href="#architecture">Trace The Harness</a>
+              </div>
+            </div>
+
+            <div class="hero-visual reveal">
+              <div class="image-stage" data-tilt-card>
+                <img
+                  src="assets/agent-harness-hero.png"
+                  alt="Dark agentic AI runtime dashboard with orchestration lanes, tool connectors, traces, server racks, and secure execution chambers"
+                />
+                <div class="scan-line" aria-hidden="true"></div>
+                <div class="floating-chip chip-top">
+                  <span>Policy gate</span>
+                  <strong>least privilege</strong>
+                </div>
+                <div class="floating-chip chip-bottom">
+                  <span>Session</span>
+                  <strong>replayable</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="metric-strip reveal" aria-label="Career metrics">
+            <article>
+              <strong data-count="8" data-suffix="+">0</strong>
+              <span>years building production systems</span>
+            </article>
+            <article>
+              <strong data-count="45" data-suffix="%">0</strong>
+              <span>failed tool calls reduced</span>
+            </article>
+            <article>
+              <strong data-count="30" data-suffix="%">0</strong>
+              <span>LLM session cost reduction</span>
+            </article>
+            <article>
+              <strong data-count="40" data-suffix="%">0</strong>
+              <span>runtime failures reduced</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band architecture" id="architecture">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Agent harness control plane</p>
+            <h2>Every autonomous action gets a policy, trace, and replay path</h2>
+            <p>
+              Useful agents need more than a prompt. They need bounded tools, resilient loops, exact observations,
+              session memory, and a way to reconstruct what happened when a workflow succeeds or fails.
+            </p>
+          </div>
+
+          <div class="diagram-panel reveal" aria-label="Agent harness architecture diagram">
+            <div class="diagram-rail">
+              <article class="flow-node">
+                <span>01</span>
+                <h3>Task Intake</h3>
+                <p>Normalize user goals, system rules, runtime budgets, identity, and environment boundaries.</p>
+              </article>
+              <article class="flow-node">
+                <span>02</span>
+                <h3>Planner Loop</h3>
+                <p>Plan, call tools, observe outputs, retry safely, terminate deliberately, and record decisions.</p>
+              </article>
+              <article class="flow-node">
+                <span>03</span>
+                <h3>Context Builder</h3>
+                <p>Select fresh context, summarize long sessions, and preserve cross-session memory without drift.</p>
+              </article>
+              <article class="flow-node">
+                <span>04</span>
+                <h3>MCP Tool Mesh</h3>
+                <p>Connect file, shell, API, calendar, ATS, retrieval, and web tools through typed contracts.</p>
+              </article>
+              <article class="flow-node">
+                <span>05</span>
+                <h3>Guarded Execution</h3>
+                <p>Apply auth checks, input validation, rate limits, isolation, sandboxing, and safe subprocesses.</p>
+              </article>
+              <article class="flow-node">
+                <span>06</span>
+                <h3>Observability</h3>
+                <p>Emit traces, spans, tool payloads, audit events, cost signals, and replayable sessions.</p>
+              </article>
+              <article class="flow-node terminal-node">
+                <span>07</span>
+                <h3>Evaluation Loop</h3>
+                <p>Score outcomes, route models, catch regressions, and improve prompts and policies from evidence.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-band craft" aria-label="Engineering craft">
+          <div class="section-heading reveal">
+            <p class="eyebrow">How I build</p>
+            <h2>Readable autonomy, safe execution, measurable behavior</h2>
+          </div>
+          <div class="craft-grid">
+            <article class="craft-card reveal">
+              <div class="icon-pulse" aria-hidden="true"></div>
+              <h3>Make the loop inspectable</h3>
+              <p>
+                I like agent systems where planning, tool arguments, observations, retries, and termination are visible
+                enough that another engineer can debug the session without folklore.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <div class="icon-pulse violet" aria-hidden="true"></div>
+              <h3>Treat tools as contracts</h3>
+              <p>
+                A tool call should have typed inputs, bounded permissions, clear failure modes, and a narrow blast
+                radius. That is where autonomy becomes practical engineering.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <div class="icon-pulse amber" aria-hidden="true"></div>
+              <h3>Leave a replay trail</h3>
+              <p>
+                Traces, audits, test fixtures, and reproducible sessions turn surprising model behavior into something
+                measurable, fixable, and teachable.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band experience" id="experience">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Experience</p>
+            <h2>Agentic AI, backend platforms, systems code, and secure production delivery</h2>
+          </div>
+
+          <div class="experience-stack">
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Mar 2025 - Present</span>
+                <h3>Sprouts AI</h3>
+                <p>Software Engineer (Agentic AI / Backend) | Chicago, IL</p>
+              </div>
+              <ul>
+                <li>
+                  Built an AI hiring agent harness in Python and FastAPI orchestrating the full agent loop (planning,
+                  tool invocation, observation handling, retries, termination), lifting candidate-match accuracy by 35%
+                  via embedding-based matching and prompt engineering.
+                </li>
+                <li>
+                  Integrated external tools and APIs in a loop (OpenAI Responses API, Greenhouse ATS, calendar APIs,
+                  MCP servers) with retry, backoff, and graceful degradation, cutting failed tool calls by ~45% and
+                  keeping workflows resilient to upstream errors.
+                </li>
+                <li>
+                  Designed context-window management and cross-session memory deciding what enters context and when to
+                  summarize, cutting token and LLM cost per session by ~30%.
+                </li>
+                <li>
+                  Secured agentic workflows with least-privilege tool access, authentication and authorization checks,
+                  input validation, prompt-injection defenses, data isolation, and audit logging, eliminating unsafe
+                  tool calls in production.
+                </li>
+                <li>
+                  Kept the harness model-agnostic behind one abstraction so local and cloud models swap freely, adding
+                  tracing and replay for reproducible, debuggable multi-agent orchestration sessions.
+                </li>
+              </ul>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <h3>Resilience Inc</h3>
+                <p>Software Engineer (Backend / Platform) | Chicago, IL</p>
+              </div>
+              <ul>
+                <li>
+                  Engineered async, event-driven backend services on Node.js and Kafka handling concurrent workloads,
+                  reducing p95 latency by 30% through batching and subprocess-based task execution.
+                </li>
+                <li>
+                  Built memory-safe, concurrent backend components in Rust using ownership, borrowing, lifetimes, and
+                  strongly typed API design, cutting runtime failures by ~40% and improving system reliability.
+                </li>
+                <li>
+                  Built scheduling and background task execution for the MERN-stack education platform, enabling
+                  reliable long-running jobs and raising student engagement by 40%.
+                </li>
+                <li>
+                  Added observability, tracing, rate limiting, and reproducible debugging while rebuilding core product
+                  features, cutting page load time by 30% and improving usability.
+                </li>
+                <li>
+                  Read and extended large unfamiliar codebases and another team's runtime, shipping cross-functional
+                  features in an Agile environment with automated CI/CD pipelines.
+                </li>
+              </ul>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <h3>Tata Steel</h3>
+                <p>Software Engineer (Systems / Backend)</p>
+              </div>
+              <ul>
+                <li>
+                  Architected cloud-native Java microservices behind a single abstraction, achieving 40% faster API
+                  response times and 99.99% uptime through async processing and concurrency tuning.
+                </li>
+                <li>
+                  Implemented performance-critical, memory-safe systems components in Rust for concurrency and safety,
+                  reducing crashes and improving reliability of production-critical services.
+                </li>
+                <li>
+                  Built infrastructure automation and process/subprocess orchestration that digitized Learning &
+                  Development systems, cutting manual management time by 60%.
+                </li>
+                <li>
+                  Hardened deployments with containerized, sandboxed execution (Docker), least-privilege access,
+                  authentication, and audit logging, strengthening security posture across critical infrastructure.
+                </li>
+                <li>
+                  Spearheaded Agile SDLC with Git, automated testing, and CI/CD while mentoring engineers and reading
+                  unfamiliar legacy runtimes.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band projects" id="projects">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Selected systems and applications</p>
+            <h2>Projects with source links and live demos where available</h2>
+          </div>
+          <div class="project-controls reveal" aria-label="Project filters">
+            <button type="button" class="filter-button active" data-filter="all">All</button>
+            <button type="button" class="filter-button" data-filter="ai">AI</button>
+            <button type="button" class="filter-button" data-filter="backend">Backend</button>
+            <button type="button" class="filter-button" data-filter="systems">Systems</button>
+            <button type="button" class="filter-button" data-filter="apps">Apps</button>
+          </div>
+          <div class="project-grid" id="project-grid">
+            <article class="project-card reveal" data-category="ai backend systems">
+              <p class="project-type">Agent protocol</p>
+              <h3>MCP</h3>
+              <p>
+                MCP servers and clients exposing tools such as file I/O, shell execution, and web operations through a
+                model-agnostic agent harness.
+              </p>
+              <div class="tag-row"><span>Python</span><span>MCP</span><span>Tools</span></div>
+              <div class="project-links"><a href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Source</a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="ai backend apps">
+              <p class="project-type">LangGraph orchestration</p>
+              <h3>AskMyStore</h3>
+              <p>
+                Store-aware agent workflow coordinating retrieval, tools, and structured answers through a deployed web
+                experience.
+              </p>
+              <div class="tag-row"><span>LangGraph</span><span>RAG</span><span>Agents</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="ai backend">
+              <p class="project-type">Agent workflow</p>
+              <h3>AgentFlow</h3>
+              <p>
+                Agent orchestration project for planning, tool routing, multi-step workflow execution, and runtime
+                coordination.
+              </p>
+              <div class="tag-row"><span>OpenAI</span><span>Agents</span><span>Workflow</span></div>
+              <div class="project-links"><a href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Source</a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="ai backend">
+              <p class="project-type">LLM search</p>
+              <h3>LangChain Chat With Search</h3>
+              <p>
+                Search-augmented chat workflow combining retrieval, model reasoning, tool use, and answer generation.
+              </p>
+              <div class="tag-row"><span>LangChain</span><span>Search</span><span>LLM</span></div>
+              <div class="project-links"><a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source</a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="ai backend apps">
+              <p class="project-type">Risk intelligence</p>
+              <h3>TradeSentinel</h3>
+              <p>
+                Trading risk and signal platform with deployed dashboards for monitoring, decision support, and
+                portfolio-aware analytics.
+              </p>
+              <div class="tag-row"><span>React</span><span>Analytics</span><span>Risk</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="backend systems">
+              <p class="project-type">Streaming backend</p>
+              <h3>Real-time Stock Market Analysis Pipeline</h3>
+              <p>
+                Kafka streaming pipeline for ingestion, processing, and analytics across high-volume market data.
+              </p>
+              <div class="tag-row"><span>Kafka</span><span>Python</span><span>Streaming</span></div>
+              <div class="project-links"><a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source</a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="backend systems">
+              <p class="project-type">Low-latency systems</p>
+              <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+              <p>
+                C++ market-data feed handler with multicast parsing, SBE decoding, order-book reconstruction, and gap
+                recovery.
+              </p>
+              <div class="tag-row"><span>C++</span><span>UDP</span><span>SBE</span></div>
+              <div class="project-links"><a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source</a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="systems">
+              <p class="project-type">Kernel systems</p>
+              <h3>Character Device Driver</h3>
+              <p>
+                Linux character device driver project covering kernel interfaces, data transfer, and systems-level
+                programming.
+              </p>
+              <div class="tag-row"><span>C</span><span>Linux</span><span>Driver</span></div>
+              <div class="project-links"><a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source</a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="systems">
+              <p class="project-type">Operating systems</p>
+              <h3>EXPOS</h3>
+              <p>
+                Experimental operating system project exploring OS internals, memory, process flow, and low-level
+                runtime behavior.
+              </p>
+              <div class="tag-row"><span>OS</span><span>C</span><span>Runtime</span></div>
+              <div class="project-links"><a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source</a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="systems">
+              <p class="project-type">Hardware design</p>
+              <h3>16-Bit RISC Processor</h3>
+              <p>
+                Processor implementation covering datapath design, instruction flow, hardware fundamentals, and
+                compute architecture.
+              </p>
+              <div class="tag-row"><span>Verilog</span><span>RISC</span><span>Hardware</span></div>
+              <div class="project-links"><a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source</a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="backend systems apps">
+              <p class="project-type">Cloud deployment</p>
+              <h3>Voting App</h3>
+              <p>
+                Kubernetes deployment project demonstrating service orchestration, container operations, and deployment
+                reliability.
+              </p>
+              <div class="tag-row"><span>Kubernetes</span><span>Docker</span><span>DevOps</span></div>
+              <div class="project-links"><a href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Source</a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="apps">
+              <p class="project-type">Web application</p>
+              <h3>STRANGERS</h3>
+              <p>
+                React application with a live demo focused on interactive state, routing, and practical front-end
+                workflows.
+              </p>
+              <div class="tag-row"><span>React</span><span>Frontend</span><span>Vercel</span></div>
+              <div class="project-links">
+                <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://strangers-react.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-category="apps backend">
+              <p class="project-type">Hiring workflow</p>
+              <h3>HireLoop</h3>
+              <p>
+                Recruiting workflow project modeling candidate flow, application state, and user-centered product
+                actions.
+              </p>
+              <div class="tag-row"><span>Full stack</span><span>Workflow</span><span>Product</span></div>
+              <div class="project-links"><a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Source</a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="apps">
+              <p class="project-type">iOS application</p>
+              <h3>Pitch Perfect</h3>
+              <p>
+                iOS audio app exploring recording, playback, mobile state, and polished user interaction.
+              </p>
+              <div class="tag-row"><span>Swift</span><span>iOS</span><span>Audio</span></div>
+              <div class="project-links"><a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source</a></div>
+            </article>
+
+            <article class="project-card reveal" data-category="apps">
+              <p class="project-type">Android game</p>
+              <h3>TicTacToe Game</h3>
+              <p>
+                Android game project with mobile UI state, game logic, and interactive app behavior.
+              </p>
+              <div class="tag-row"><span>Android</span><span>Game</span><span>Mobile</span></div>
+              <div class="project-links"><a href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Source</a></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-band research" id="research">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Research and credentials</p>
+            <h2>Applied experimentation, systems depth, and disciplined developer practice</h2>
+          </div>
+          <div class="research-grid">
+            <article class="research-card reveal">
+              <h3>IEEE Publication</h3>
+              <p>
+                Comparative study of movie recommendation systems connecting data science, experimentation, and model
+                evaluation.
+              </p>
+              <div class="project-links">
+                <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+                <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+                <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+              </div>
+            </article>
+            <article class="research-card skill-card reveal">
+              <h3>Core Stack</h3>
+              <div class="skill-cloud" aria-label="Technical skills">
+                <span>Python</span><span>Rust</span><span>Go</span><span>TypeScript</span><span>C++</span>
+                <span>FastAPI</span><span>MCP</span><span>LangGraph</span><span>LangChain</span><span>RAG</span>
+                <span>Kafka</span><span>Docker</span><span>Kubernetes</span><span>OpenAI APIs</span><span>Anthropic APIs</span>
+                <span>Tracing</span><span>Replay</span><span>CI/CD</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
